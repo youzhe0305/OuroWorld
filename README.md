@@ -2,9 +2,11 @@
   <img src="asset/Logos/OuroWorld_Logo.png" alt="OuroWorld Logo" width="480">
 </p>
 
-# OuroWorld
-
-**Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs**
+<h2 align="center">
+  OuroWorld:<br>
+  Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs<br>
+  <sub>ICLR 2027</sub>
+</h2>
 
 <p align="center">
   <a href="https://www.youzhexie.me/">You-Zhe Xie</a><sup><img src="asset/Logos/NYCU_Logo_white.png" alt="NYCU" height="14"><img src="asset/Logos/Alaya_Lab_Logo_white.png" alt="Alaya Lab" height="14"></sup>,
@@ -19,12 +21,22 @@
   <sup>&dagger;</sup> Corresponding authors
 </p>
 
-[![Project Page](https://img.shields.io/badge/OuroWorld-Website-green?logo=googlechrome&logoColor=white)](https://ouroworld.userwei.com)
-[![arXiv](https://img.shields.io/badge/arXiv-2610.12461-b31b1b.svg)](https://arxiv.org/abs/2610.12461)
-[![Hugging Face Papers](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Papers-yellow)](https://huggingface.co/papers/2610.12461)
-[![Dataset Download](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow)](https://huggingface.co/datasets/YouZhe/OuroWorld-dataset)
-[![Code](https://img.shields.io/badge/Code-GitHub-black?logo=github&logoColor=white)](https://github.com/youzhe0305/OuroWorld)
-[![Contact](https://img.shields.io/badge/Contact-Email-blue?logo=gmail&logoColor=white)](mailto:youzhe0305.cs12@nycu.edu.tw)
+<p align="center">
+  <a href="https://openreview.net/forum?id=XXXX"><img src="https://img.shields.io/badge/ICLR-2027-4b44ce.svg" alt="ICLR 2027"></a>
+  <a href="https://ouroworld.userwei.com"><img src="https://img.shields.io/badge/OuroWorld-Website-green?logo=googlechrome&logoColor=white" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2610.12461"><img src="https://img.shields.io/badge/arXiv-2610.12461-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2610.12461"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Papers-yellow" alt="Hugging Face Papers"></a>
+  <a href="https://huggingface.co/datasets/YouZhe/OuroWorld-dataset"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow" alt="Dataset Download"></a>
+  <a href="https://github.com/youzhe0305/OuroWorld"><img src="https://img.shields.io/badge/Code-GitHub-black?logo=github&logoColor=white" alt="Code"></a>
+  <a href="mailto:youzhe0305.cs12@nycu.edu.tw"><img src="https://img.shields.io/badge/Contact-Email-blue?logo=gmail&logoColor=white" alt="Contact"></a>
+</p>
+
+## 🔥 News
+
+- **[2026/12]** OuroWorld is accepted to **ICLR 2027**! 🎉
+- **[2026/10]** Paper released on [arXiv](https://arxiv.org/abs/2610.12461).
+
+---
 
 OuroWorld turns a static 3D Gaussian Splatting (3DGS) scene from any source
 (a reconstruction, or a 3D world model such as HY-World 2.0, Marble or
@@ -63,6 +75,7 @@ static 3DGS ──► scene package ──► reference video ──► multi-vi
 
 ## Outline
 
+- [News](#-news)
 - [Project Structure](#project-structure)
 - [Installation](#installation)
 - [Released Data](#released-data)
@@ -391,10 +404,10 @@ We build on [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-
 ## Citation
 
 ```bibtex
-@article{xie2026ouroworld,
-  title   = {{OuroWorld}: Bringing Any {3D} World Alive as Diverse, Endlessly Looping {3D} Cinemagraphs},
-  author  = {Xie, You-Zhe and Chou, Ting-Wei and Li, Yu-Hsuan and Zhang, Kaipeng and Wang, Zhixiang and Liu, Yu-Lun},
-  journal = {arXiv preprint arXiv:2610.12461},
-  year    = {2026}
+@inproceedings{xie2026ouroworld,
+  title     = {{OuroWorld}: Bringing Any {3D} World Alive as Diverse, Endlessly Looping {3D} Cinemagraphs},
+  author    = {Xie, You-Zhe and Chou, Ting-Wei and Li, Yu-Hsuan and Zhang, Kaipeng and Wang, Zhixiang and Liu, Yu-Lun},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
